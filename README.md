@@ -88,10 +88,11 @@
 - [Google Developer Group on Campus Konkuk](https://gdgoc-konkuk.com/) (2023-2025)
 - [SKT Devocean Young](https://devocean.sk.com/community/youngList.do) (2024)
 <!-- - [JavaScript Deep Dive Study](https://github.com/gdsc-konkuk/24-25-study-js-deep-dive) -->
+<!--
 ---
 
 ### Fun Fact
-- I once memorized **100 digits of π** when I was 12, just for fun
+- I once memorized **100 digits of π** when I was 12, just for fun --> I think it's not funny anymore
 <!--
 ---
 
