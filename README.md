@@ -92,7 +92,7 @@
 ---
 
 ### Fun Fact
-- I once memorized **100 digits of π** when I was 12, just for fun --> I think it's not funny anymore
+- I once memorized **100 digits of π** when I was 12, just for fun -->  <!-- I think it's not funny anymore -->
 <!--
 ---
 
